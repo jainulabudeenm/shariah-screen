@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shariah-screen",
+  "description": "A Shariah compliance screen that shows its working.",
+  "owner": {
+    "name": "Zain",
+    "url": "https://github.com/jainulabudeenm"
+  },
+  "plugins": [
+    {
+      "name": "shariah-screen",
+      "description": "Screens an investment for Shariah compliance against your standard (AAOIFI, S&P, DJIM, MSCI or your scholar's numbers), with every ratio sourced.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

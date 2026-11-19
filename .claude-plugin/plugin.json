@@ -1,0 +1,9 @@
+{
+  "name": "shariah-screen",
+  "version": "1.0.0",
+  "description": "Screens a stock, fund or other investment for Shariah compliance against the standard you follow: business activity, then sourced financial ratios, then purification. Shows its working and ends with your scholar's final word. A screening aid, not a fatwa.",
+  "author": {
+    "name": "Zain",
+    "url": "https://github.com/jainulabudeenm"
+  }
+}

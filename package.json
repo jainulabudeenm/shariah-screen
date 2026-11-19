@@ -1,0 +1,37 @@
+{
+  "name": "shariah-screen",
+  "version": "1.0.0",
+  "description": "Install the Shariah Screen skill for Claude. Screens a stock or fund for Shariah compliance against the standard you follow, with every number sourced. A screening aid, not a fatwa.",
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "claude-code",
+    "shariah",
+    "islamic-finance",
+    "halal-investing",
+    "aaoifi",
+    "stock-screening"
+  ],
+  "author": "Zain Hasan",
+  "license": "MIT",
+  "bin": {
+    "shariah-screen": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/shariah-screen.skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jainulabudeenm/shariah-screen.git"
+  },
+  "homepage": "https://github.com/jainulabudeenm/shariah-screen#readme",
+  "bugs": {
+    "url": "https://github.com/jainulabudeenm/shariah-screen/issues"
+  }
+}
