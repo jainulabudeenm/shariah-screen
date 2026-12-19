@@ -1,6 +1,6 @@
 {
   "name": "shariah-screen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Install the Shariah Screen skill for Claude. Screens a stock or fund for Shariah compliance against the standard you follow, with every number sourced. A screening aid, not a fatwa.",
   "keywords": [
     "claude",
@@ -19,7 +19,7 @@
   },
   "files": [
     "bin/",
-    "skills/shariah-screen.skill",
+    "skills/",
     "README.md",
     "LICENSE"
   ],

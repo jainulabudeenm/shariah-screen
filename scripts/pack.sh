@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Rebuild the .skill bundles from the skills/ folders.
-# The folders are the source of truth. The .skill zips are what npx installs.
+# The folders are the source of truth, and npx installs the folders. The .skill zips are for upload to claude.ai.
 # Run this after editing anything under skills/.
 set -euo pipefail
 
